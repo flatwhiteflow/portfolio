@@ -1,13 +1,15 @@
 /* Desk screen article. Builds on two-of-a-kind-note.css (shared .frame-note styles). */
-.frame-note .photo-todo{margin:38px 0 44px}
-.frame-note .slot{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;border:1.5px dashed rgba(65,48,34,.28);border-radius:18px;background:#efe7dc;color:var(--brown);font:12px/1.5 Plex,monospace;text-align:center;padding:24px}
-.frame-note .hero-photo .slot{aspect-ratio:1;border-radius:26px}
 .frame-note .wide{margin:38px 0 44px}
 .frame-note .wide img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(65,48,34,.14);box-shadow:0 24px 50px rgba(65,48,34,.08);background:#f6efd9}
-.frame-note .wide figcaption,.frame-note .photo-todo figcaption{margin-top:13px}
 .frame-note .face-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:30px 0 36px;padding:0;list-style:none}
 .frame-note .face-list li{padding:17px 15px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.35)}
 .frame-note .face-list b{display:block;font:11px/1.4 Plex,monospace;color:var(--brown);margin-bottom:12px}
 .frame-note .face-list strong{display:block;font-size:16px;font-weight:500;letter-spacing:-.02em}
 .frame-note .face-list span{display:block;font-size:13px;line-height:1.45;color:var(--muted);margin-top:6px}
 @media(max-width:700px){.frame-note .face-list{grid-template-columns:1fr}}
+.frame-note .photo{margin:38px 0 44px}
+.frame-note .photo img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(65,48,34,.14);box-shadow:0 24px 50px rgba(65,48,34,.08);background:#e9e0d3}
+.frame-note .wide figcaption,.frame-note .photo figcaption{margin-top:13px}
+.frame-note .photo-pair .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.frame-note .photo--tall img{max-width:460px}
+@media(max-width:520px){.frame-note .photo-pair .pair{grid-template-columns:1fr}}
