@@ -1,0 +1,18 @@
+/* Flatwhite article. Builds on two-of-a-kind-note.css and desk-screen-note.css. */
+.fw-note .frame-hero{grid-template-columns:1fr;margin-bottom:34px}
+.fw-note .frame-hero .intro p{max-width:720px}
+.fw-note .fw-links{display:flex;flex-wrap:wrap;gap:8px 26px}
+.fw-note .fw-hero{margin:0 0 74px}
+.fw-note .fw-hero img{background:#efe3d4}
+.fw-note .photo--tall img{max-width:420px}
+.fw-note .fw-phone img{max-width:300px}
+.fw-note .fw-pair{max-width:600px}
+.fw-note .fw-pair--labrador{max-width:480px}
+.fw-note .fw-reddit{margin:22px 0 40px}
+.fw-note .fw-reddit img{background:#fafafa}
+.fw-note .fw-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:30px 0 0;padding:0;list-style:none}
+.fw-note .fw-stats li{padding:17px 15px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.35)}
+.fw-note .fw-stats strong{display:block;font-size:clamp(30px,4vw,44px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.fw-note .fw-stats span{display:block;font:11px/1.4 Plex,monospace;color:var(--brown);margin-top:8px;text-transform:uppercase;letter-spacing:.08em}
+.fw-note .fw-flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.fw-note .fw-flow{grid-template-columns:1fr}}
