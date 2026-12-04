@@ -3,6 +3,7 @@
   if (!entries.length) return;
 
   const details = [
+    { index: '06', tag: 'At home', key: 'home', date: 'Published 4 Dec 2026' },
     { index: '05', tag: 'At home', key: 'home', date: 'Published 28 Nov 2026' },
     { index: '04', tag: 'At home', key: 'home', date: 'Published 31 Oct 2026' },
     { index: '03', tag: 'Applied AI', key: 'ai', date: 'Published 26 Oct 2026' },
